@@ -12,7 +12,7 @@ An agent skill (`nk-x-post-desk`) with one Python script. The picture above is `
 command below from the example in this repository, after the first post was marked as posted and a post link was
 pasted into the second post's reply field. The example's tool and posts are invented, and so is the pasted link.
 
-Part of [nickkk-skills](https://github.com/NickkkLian/nickkk-skills): 14 agent skills that work with numbers, check an agent's work, guard a repository, and write and present.
+Part of [nickkk-skills](https://github.com/NickkkLian/nickkk-skills): 8 agent skills that work with numbers, check an agent's work, guard a repository, and write and present.
 
 ## File names X turns into links, and the ones it leaves
 
